@@ -76,6 +76,7 @@ Pull request!
 - [MenubarX](https://menubarx.app) | A browser in your menu bar
 - [PlayStatus](https://github.com/nbolar/PlayStatus) | macOS app that allows the control of music playback from the menu bar
 - [Vanilla](https://matthewpalmer.net/vanilla/) | Basic click and hide menu bar icons
+- [💰 Little Notch](https://littlenotch.app/) | Turns the MacBook notch into a Dynamic Island for music, timers, files and clipboard
 
 ### 🖱 Peripheral Utilities
 - [Mos](https://mos.caldis.me) | Reverses the mouse scroll direction without reversing the trackpad, plus smooth scrolling 
