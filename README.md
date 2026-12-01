@@ -132,6 +132,7 @@ Pull request!
 - [⭐️ Dockey](https://dockey.publicspace.co) | Advanced macOS dock options
 - [⭐️ Onyx](https://www.titanium-software.fr/en/onyx.html) | General system cleanup
 - [Dusty](https://github.com/yagcioglutoprak/dusty) | Open-source menu bar disk cleaner that only deletes from a fixed allowlist and shows every path before removing it
+- [💰 CleanBit](https://getcleanbit.app/) | Native SwiftUI Mac App Store disk cleaner (sandboxed, no root) with per-item safety tiers, Trash recovery for review items, Xcode & 12+ package managers, Git-safe build artifacts, and old Claude Code/Codex sessions
 - [⭐️ TabLift](https://github.com/turtle-key/TabLift) | A lightweight, open-source macOS utility that automatically restores minimized app windows when switching with ⌘+Tab or ⌘+`.
 - [Shifty](https://shifty.natethompson.io/en/) | Advanced night shift controls
 - [Swift Quit](https://swiftquit.com) | Quits apps when clicking the red button
