@@ -68,6 +68,7 @@ Pull request!
 - [HandBrake](https://handbrake.fr) | Converting and compressing video files
 - [Infuse](https://firecore.com/infuse) | Video player supporting HDR and spatial audio
 - [Utai](https://github.com/toto-minai/Utai) | Mp3 file tagger
+- [💰 AutoZoom](https://autozoom.app/) | Screen recorder that zooms in on every click automatically, with motion blur and AI captions
 - [💰 ff·Works 3](https://www.ffworks.net) | A Comprehensive Media Tool for macOS
 
 ### 📊 Menu Bar Enhancements
