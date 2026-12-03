@@ -28,10 +28,12 @@ Pull request!
 ## The Stuff
 
 ### 🎧 Audio Utilities
+- [AudioSmith](https://actnow.dev/audiosmith) | Open-source local Apple Silicon studio for TTS, voice cloning, audiobooks, dubbing, and transcription
 - [BackgroundMusic](https://github.com/kyleneideck/BackgroundMusic/releases) | Individual app volume control
 - [Beardie](https://github.com/Stillness-2/beardie) | Intelligently reroute your macs pause key to a music player + media control commands
 - [BlackHole](https://existential.audio/blackhole/) | Very simple audio driver for routing audio between apps
 - [Ocenaudio](https://www.ocenaudio.com) | Easy, fast and powerful audio editor
+- [VoxtMini](https://actnow.dev/voxtmini) | Open-source local macOS voice input app to transcribe, translate, and rewrite in any app
 - [💰 AudioHijack](https://rogueamoeba.com/audiohijack/) | Highly configurable audio recording from apps
 - [💰 AudioWrangler](https://apps.apple.com/ca/app/audiowrangler/id1565701763?mt=12) | Auto priority based input / output switching on device connection
 - [💰 Loopback](https://rogueamoeba.com/loopback/) | Audio driver and user interface for highly flexible audio routing
