@@ -104,6 +104,7 @@ Pull request!
 - [💰 Forklift](https://binarynights.com) |  File Manager and FTP/SFTP/WebDAV/Amazon S3 client
 - [💰 Hazeover](https://hazeover.com) | Dim the entire windows except for the app in focus
 - [💰 Transmit](https://panic.com/transmit/) |  File Manager and FTP/SFTP/WebDAV/Amazon S3 client
+- [Refto](https://refto.one/) - Native macOS visual reference and design inspiration manager with offline color and content search.
 
 ### 🧭 Safari Extensions
 - [⭐️ Adguard for Safari](https://adguard.com/en/adguard-safari/overview.html) | Free and open source, highly customizable and lightning fast ad blocking extension.
