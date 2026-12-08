@@ -31,7 +31,9 @@ Pull request!
 - [BackgroundMusic](https://github.com/kyleneideck/BackgroundMusic/releases) | Individual app volume control
 - [Beardie](https://github.com/Stillness-2/beardie) | Intelligently reroute your macs pause key to a music player + media control commands
 - [BlackHole](https://existential.audio/blackhole/) | Very simple audio driver for routing audio between apps
+- [Fader](https://github.com/pantafive/fader) | Menu bar mixer that switches the output device, sets volume and output per app and plays to several devices at once
 - [Ocenaudio](https://www.ocenaudio.com) | Easy, fast and powerful audio editor
+- [Stenografista](https://github.com/pantafive/stenografista) | Records calls from the microphone and system audio, then transcribes them, tells speakers apart and writes a summary on the Mac
 - [💰 AudioHijack](https://rogueamoeba.com/audiohijack/) | Highly configurable audio recording from apps
 - [💰 AudioWrangler](https://apps.apple.com/ca/app/audiowrangler/id1565701763?mt=12) | Auto priority based input / output switching on device connection
 - [💰 Loopback](https://rogueamoeba.com/loopback/) | Audio driver and user interface for highly flexible audio routing
