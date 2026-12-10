@@ -43,6 +43,7 @@ Pull request!
 - [Orion](https://browser.kagi.com) | Webkit based and safari inspired browser with chrome and firefox extensions
 
 ### 🖥 Display Customization
+- [💰 Lo-Rain](https://lorain.app/) | Animated weather scenes, ambient sound, wallpapers and screensavers for macOS.
 - [MonitorControl](https://github.com/MonitorControl/MonitorControl#readme) | Control display's brightness & volume as if it was a native Apple Display
 - [ScreenSavers](https://github.com/agarrharr/awesome-macos-screensavers) | Curated list of macOS screensavers
 - [Übersicht](http://tracesof.net/uebersicht/) | Desktop modifications, like rainmeter but on macOS
@@ -71,6 +72,7 @@ Pull request!
 - [💰 ff·Works 3](https://www.ffworks.net) | A Comprehensive Media Tool for macOS
 
 ### 📊 Menu Bar Enhancements
+- [💰 NotchNook Pro](https://notchnook.pro/) | Media controls, calendar, files and coding agent status in the Mac notch.
 - [Hidden Bar](https://github.com/dwarvesf/hidden) | Basic click and hide menu bar icons
 - [⭐️ Ice](https://github.com/jordanbaird/Ice) | Powerful menu bar manager for macOS
 - [MenubarX](https://menubarx.app) | A browser in your menu bar
@@ -124,6 +126,7 @@ Pull request!
 - [Pareto Security](https://github.com/ParetoSecurity/pareto-mac) | Automatically audit your Mac for basic security hygiene
 
 ### ⚙️ System Tools
+- [💰 Magic Dock](https://magicdock.app/) | Customizable replacement for the macOS Dock with widgets, themes and workspaces.
 - [⭐️ AppCleaner](https://freemacsoft.net/appcleaner/) | Finds and removes random miscellaneous files when you delete an app
 - [⭐️ MediaMate](https://wouter01.github.io/MediaMate/) | Fresh visuals for Volume, Brightness and Now Playing.
 - [⭐️ Silicon](https://github.com/DigiDNA/Silicon) | Simple app to check if an app is native on Apple Silicon / m1
