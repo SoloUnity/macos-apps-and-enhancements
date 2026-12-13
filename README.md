@@ -86,6 +86,7 @@ Pull request!
 - [💰⭐️ AirBuddy](https://v2.airbuddy.app/?ref=bradleychambers2) | iOS-like airpods device animation, connect with commands
 - [💰 Better Mouse](https://better-mouse.com) | Aims to replace 3rd party mouse drivers
 - [💰 SteerMouse](http://www.plentycom.jp/en/steermouse/index.html) | Control mouse settings on a hardware level
+- [💰 MacPalm Pro](https://macpalmpro.github.io/) | Runs shortcuts and workflows when you tap the palm rests of a compatible Apple silicon MacBook
 - [💰 Magic Switch](https://magic-switch.com) | Allows you to switch your Magic Mouse, Magic Keyboard & Magic Trackpad between multiple Macs with different Apple IDs
 
 ### 👨‍💻 Productivity Apps
