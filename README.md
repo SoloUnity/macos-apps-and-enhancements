@@ -129,6 +129,7 @@ Pull request!
 - [⭐️ Silicon](https://github.com/DigiDNA/Silicon) | Simple app to check if an app is native on Apple Silicon / m1
 - [⭐️ The Unarchiver](https://apps.apple.com/ca/app/the-unarchiver/id425424353?mt=12) | Unarchiver / uncompressor for compressed files of all types
 - [CoconutBattery](https://www.coconut-flavour.com/coconutbattery/) | Macos and iOS battery health information
+- [Mac Fan Studio](https://macfanstudio.github.io/) | Monitor fan speeds and temperatures for free. Pro adds fan control on supported MacBook Pro models.
 - [⭐️ Dockey](https://dockey.publicspace.co) | Advanced macOS dock options
 - [⭐️ Onyx](https://www.titanium-software.fr/en/onyx.html) | General system cleanup
 - [Dusty](https://github.com/yagcioglutoprak/dusty) | Open-source menu bar disk cleaner that only deletes from a fixed allowlist and shows every path before removing it
