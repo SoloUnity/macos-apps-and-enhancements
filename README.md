@@ -141,6 +141,7 @@ Pull request!
 - [CotEditor](https://coteditor.com) |  Lightweight plain-text editor for macOS
 - [bbedit](https://www.barebones.com/products/bbedit/) |  OG text editor
 - [Textmate](https://macromates.com) |  Editor that brings Apple's approach to operating systems into the world of text editors
+- [MacPad](https://github.com/nks-hub/nks-macpad) | Tabbed plain-text editor with draft recovery, pinned tabs and a split view
 - [💰 SublimeText](http://www.sublimetext.com) |  Sophisticated text editor for code, markup and prose
 
 ### 👉 Touch Bar Enhancements
