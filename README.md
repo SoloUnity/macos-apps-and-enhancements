@@ -93,6 +93,7 @@ Pull request!
 - [Amphetamine](https://apps.apple.com/ca/app/amphetamine/id937984704?mt=12) | Utility to prevent your Mac from sleeping based on timers, conditions, etc.
 - [Flow](https://apps.apple.com/ca/app/flow-focus-pomodoro-timer/id1423210932) | Pomodoro studying timer
 - [⭐️ OwlOCR](https://apps.apple.com/ca/app/owlocr-screenshot-to-text/id1499181666?mt=12) | OCR (Screenshot to output) for text, can convert unsearchable pdfs to searchable
+- [SnapApp](https://snapapp.im/) | Native macOS screenshot & annotation snipping tool (free core capture, arrows, text, highlights; optional one-time Pro adds local blur, solid redaction, numbered steps & offline Apple Vision OCR)
 - [⭐️ Motrix](https://motrix.app) | Download manager and speed booster
 - [⭐️ Tinkertool](https://www.bresink.com/osx/TinkerTool.html) | Terminal commands in a gui, advanced macOS settings
 - [App Fair](https://appfair.app) | GUI interface for all of homebrew casks (apps)
