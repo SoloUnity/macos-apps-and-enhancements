@@ -41,6 +41,7 @@ Pull request!
 ### 🔎 Browsers
 - [⭐️ Arc](https://arc.net) | A beautifully designed, mac conscious, chromium browser
 - [Orion](https://browser.kagi.com) | Webkit based and safari inspired browser with chrome and firefox extensions
+- [Pane](https://rounded.works/) | Open-source Chromium macOS browser where every profile is an isolated identity, encrypted on disk ([GitHub](https://github.com/rounded-corners/pane))
 
 ### 🖥 Display Customization
 - [MonitorControl](https://github.com/MonitorControl/MonitorControl#readme) | Control display's brightness & volume as if it was a native Apple Display
