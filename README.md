@@ -68,6 +68,7 @@ Pull request!
 - [HandBrake](https://handbrake.fr) | Converting and compressing video files
 - [Infuse](https://firecore.com/infuse) | Video player supporting HDR and spatial audio
 - [Utai](https://github.com/toto-minai/Utai) | Mp3 file tagger
+- [💰 CapMB](https://clydetools.com/capmb/) | Offline macOS video compressor targeting exact MB size limits (10 / 16 / 25 MB presets or custom) via VideoToolbox
 - [💰 ff·Works 3](https://www.ffworks.net) | A Comprehensive Media Tool for macOS
 
 ### 📊 Menu Bar Enhancements
@@ -101,8 +102,11 @@ Pull request!
 - [Maccy](https://maccy.app) | Clipboard manager
 - [Pesty](https://github.com/momenbasel/pesty) | Native open-source clipboard manager, color-coded clipboard strip with pinboards, instant search and keyboard pasting
 - [Raycast](https://www.raycast.com) | Replaces spotlight with a great extension store
+- [💰 Curtain](https://clydetools.com) | Dim or blackout sensitive windows during screen shares without Screen Recording permission
 - [💰 Forklift](https://binarynights.com) |  File Manager and FTP/SFTP/WebDAV/Amazon S3 client
 - [💰 Hazeover](https://hazeover.com) | Dim the entire windows except for the app in focus
+- [💰 HourSlate](https://clydetools.com/hourslate/) | Offline macOS menu bar time tracker with Harvest CSV import and native PDF invoicing
+- [💰 StubSheet](https://clydetools.com/stubsheet/) | Offline macOS receipt OCR to Schedule C CSV and ZIP archiver using Apple Vision
 - [💰 Transmit](https://panic.com/transmit/) |  File Manager and FTP/SFTP/WebDAV/Amazon S3 client
 
 ### 🧭 Safari Extensions
