@@ -104,6 +104,7 @@ Pull request!
 - [💰 Forklift](https://binarynights.com) |  File Manager and FTP/SFTP/WebDAV/Amazon S3 client
 - [💰 Hazeover](https://hazeover.com) | Dim the entire windows except for the app in focus
 - [💰 Transmit](https://panic.com/transmit/) |  File Manager and FTP/SFTP/WebDAV/Amazon S3 client
+- [Zipp](https://www.zippdesk.com/) | Remote desktop for Apple silicon Macs: control Mac, Windows and Linux machines (including headless Linux via its agent) from a Mac, iPhone/iPad or Android, with multi-monitor sessions, file transfer and a remote terminal
 
 ### 🧭 Safari Extensions
 - [⭐️ Adguard for Safari](https://adguard.com/en/adguard-safari/overview.html) | Free and open source, highly customizable and lightning fast ad blocking extension.
