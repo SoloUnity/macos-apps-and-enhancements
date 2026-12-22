@@ -97,6 +97,8 @@ Pull request!
 - [⭐️ Tinkertool](https://www.bresink.com/osx/TinkerTool.html) | Terminal commands in a gui, advanced macOS settings
 - [App Fair](https://appfair.app) | GUI interface for all of homebrew casks (apps)
 - [AutoFocus](https://github.com/synappser/AutoFocus) | Automatically raise windows to prominence through your mouse
+- [Cue by Sophon](https://heycue.io/) | Notarized macOS desktop voice dictation and meeting transcription workspace with on-device Gemma 4 text polishing
+- [Cue Office](https://cueoffice.ai/) | Desktop Docs, Sheets, Slides, and PDF workspace for macOS (free download and viewing; Premium editing and AI utilities)
 - [Figr](https://www.figr.app) | Unit conversion tool
 - [Maccy](https://maccy.app) | Clipboard manager
 - [Pesty](https://github.com/momenbasel/pesty) | Native open-source clipboard manager, color-coded clipboard strip with pinboards, instant search and keyboard pasting
