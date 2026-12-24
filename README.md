@@ -101,6 +101,7 @@ Pull request!
 - [Maccy](https://maccy.app) | Clipboard manager
 - [Pesty](https://github.com/momenbasel/pesty) | Native open-source clipboard manager, color-coded clipboard strip with pinboards, instant search and keyboard pasting
 - [Raycast](https://www.raycast.com) | Replaces spotlight with a great extension store
+- [💰 Notchi](https://notch.website/use-cases/menu-bar-ai?utm_source=macos-apps-and-enhancements&utm_medium=listing&utm_campaign=evergreen) | Personal AI in the Mac notch and menu bar; one continuing conversation, local data, no account, BYOK (free forever if downloaded and claimed by Dec 31, 2026, then $19 one-time)
 - [💰 Forklift](https://binarynights.com) |  File Manager and FTP/SFTP/WebDAV/Amazon S3 client
 - [💰 Hazeover](https://hazeover.com) | Dim the entire windows except for the app in focus
 - [💰 Transmit](https://panic.com/transmit/) |  File Manager and FTP/SFTP/WebDAV/Amazon S3 client
