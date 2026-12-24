@@ -95,6 +95,7 @@ Pull request!
 - [⭐️ OwlOCR](https://apps.apple.com/ca/app/owlocr-screenshot-to-text/id1499181666?mt=12) | OCR (Screenshot to output) for text, can convert unsearchable pdfs to searchable
 - [⭐️ Motrix](https://motrix.app) | Download manager and speed booster
 - [⭐️ Tinkertool](https://www.bresink.com/osx/TinkerTool.html) | Terminal commands in a gui, advanced macOS settings
+- [AiBOX](https://aibox.im) | Portable single-file installer that downloads, verifies, and configures 48 desktop AI apps on macOS
 - [App Fair](https://appfair.app) | GUI interface for all of homebrew casks (apps)
 - [AutoFocus](https://github.com/synappser/AutoFocus) | Automatically raise windows to prominence through your mouse
 - [Figr](https://www.figr.app) | Unit conversion tool
