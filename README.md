@@ -136,6 +136,8 @@ Pull request!
 - [Shifty](https://shifty.natethompson.io/en/) | Advanced night shift controls
 - [Swift Quit](https://swiftquit.com) | Quits apps when clicking the red button
 - [💰 Ejectify](https://ejectify.app) | Automatically eject and mount drives on sleep and wake, useful for external drives
+- [💰 Pairfold](https://kayabyte.dev/mac/pairfold/?ref=awesome-enh) | Mirror or two-way folder sync with a preview before anything is copied; replaced files are archived
+- [💰 NoteRescue](https://kayabyte.dev/mac/noterescue/?ref=awesome-enh) | Get deleted notes, contacts and calendar items back from Time Machine or iPhone backups
 
 ### 📝 Text Editors
 - [CotEditor](https://coteditor.com) |  Lightweight plain-text editor for macOS
