@@ -67,6 +67,7 @@ Pull request!
 - [IINA+](https://github.com/iina-plus) | IINA media player with additional features and bug fixes
 - [HandBrake](https://handbrake.fr) | Converting and compressing video files
 - [Infuse](https://firecore.com/infuse) | Video player supporting HDR and spatial audio
+- [StreamBridge for Plex](https://streambridgeforplex.com/) | Native macOS app that puts Stremio catalogs, your Plex Watchlist and your Letterboxd watchlist into Plex as collections that keep themselves current, streamed from your own debrid account with no Zurg, rclone or Docker, with synced subtitles in two languages and an iPhone companion. Free version with no time limit; optional $39 one-time Pro.
 - [Utai](https://github.com/toto-minai/Utai) | Mp3 file tagger
 - [💰 ff·Works 3](https://www.ffworks.net) | A Comprehensive Media Tool for macOS
 
