@@ -87,6 +87,7 @@ Pull request!
 - [💰 Better Mouse](https://better-mouse.com) | Aims to replace 3rd party mouse drivers
 - [💰 SteerMouse](http://www.plentycom.jp/en/steermouse/index.html) | Control mouse settings on a hardware level
 - [💰 Magic Switch](https://magic-switch.com) | Allows you to switch your Magic Mouse, Magic Keyboard & Magic Trackpad between multiple Macs with different Apple IDs
+- [Glide for Mac](https://www.glidemac.com/en/) | Native 6.8 MB external mouse utility with free independent scroll reversal, 21 window snaps, zero-Screen-Recording Option+Tab switcher, and mouse gestures (optional one-time Pro for smooth scrolling & side buttons)
 
 ### 👨‍💻 Productivity Apps
 - [⭐️ Alfred](https://www.alfredapp.com) | Replaces spotlight, instant app/files/folder/web search, see [Alfred Powerpack](#Alfred-Powerpack)
