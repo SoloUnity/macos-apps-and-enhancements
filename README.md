@@ -82,6 +82,7 @@ Pull request!
 - [CameraController](https://github.com/Itaybre/CameraController) | Control exposure and color settings on external USB webcams
 - [Ears](https://clickontyler.com/ears/download/) | Audio input/output switcher based on commands
 - [LinearMouse](https://linearmouse.org) | Disables mouse acceleration and some other mouse settings
+- [Selkie](https://yorben.me/selkie/) | Turns the edges of the trackpad into volume and brightness sliders while you hold a key
 - [⭐️ MacMouseFix](https://mousefix.org/) | A simple way to make your mouse better
 - [💰⭐️ AirBuddy](https://v2.airbuddy.app/?ref=bradleychambers2) | iOS-like airpods device animation, connect with commands
 - [💰 Better Mouse](https://better-mouse.com) | Aims to replace 3rd party mouse drivers
