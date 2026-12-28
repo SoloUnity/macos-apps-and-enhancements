@@ -132,6 +132,7 @@ Pull request!
 - [⭐️ Dockey](https://dockey.publicspace.co) | Advanced macOS dock options
 - [⭐️ Onyx](https://www.titanium-software.fr/en/onyx.html) | General system cleanup
 - [Dusty](https://github.com/yagcioglutoprak/dusty) | Open-source menu bar disk cleaner that only deletes from a fixed allowlist and shows every path before removing it
+- [Papack](https://github.com/SSStingg/Papack) | Free open-source (GPL-3.0) tool to move Mac apps and their data to an external drive, plus one-click cleanup of junk, caches and orphan leftovers and dedicated WeChat / QQ cleanup (14 languages)
 - [⭐️ TabLift](https://github.com/turtle-key/TabLift) | A lightweight, open-source macOS utility that automatically restores minimized app windows when switching with ⌘+Tab or ⌘+`.
 - [Shifty](https://shifty.natethompson.io/en/) | Advanced night shift controls
 - [Swift Quit](https://swiftquit.com) | Quits apps when clicking the red button
