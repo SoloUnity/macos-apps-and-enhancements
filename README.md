@@ -136,6 +136,7 @@ Pull request!
 - [Shifty](https://shifty.natethompson.io/en/) | Advanced night shift controls
 - [Swift Quit](https://swiftquit.com) | Quits apps when clicking the red button
 - [💰 Ejectify](https://ejectify.app) | Automatically eject and mount drives on sleep and wake, useful for external drives
+- [💰 FineDot](https://finedot.app) | Native Apple Silicon Mac-to-Mac remote desktop over LAN or Tailscale with E2E encryption, 4:2:2 10-bit text clarity, and native IME
 
 ### 📝 Text Editors
 - [CotEditor](https://coteditor.com) |  Lightweight plain-text editor for macOS
